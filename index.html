@@ -588,7 +588,7 @@
     } else {
       shareText = 'ライトスタンド、倒すな！🎬\n' + st.name + 'で' + score.toFixed(1) + '秒キープしたよ！\n#ライトスタンド倒すな';
     }
-    const shareUrl = 'https://lightstandgame.vercel.app/';
+    const shareUrl = location.origin + '/';
     $('btnShare').href = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(shareText) + '&url=' + encodeURIComponent(shareUrl);
 
     show('ovOver');
